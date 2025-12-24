@@ -1,0 +1,1113 @@
+{
+  "id": "pipeline_1764778928410",
+  "startedAt": "2025-12-03T16:22:08.410Z",
+  "status": "auditing",
+  "currentPhase": "security-audit",
+  "phases": [
+    {
+      "phase": "market-research",
+      "status": "completed",
+      "startedAt": "2025-12-03T16:22:08.417Z",
+      "completedAt": "2025-12-03T16:22:08.597Z",
+      "duration": 180
+    },
+    {
+      "phase": "design-system",
+      "status": "completed",
+      "startedAt": "2025-12-03T16:22:08.597Z",
+      "completedAt": "2025-12-03T16:26:59.395Z",
+      "duration": 290798
+    },
+    {
+      "phase": "code-generation",
+      "status": "completed",
+      "startedAt": "2025-12-03T16:26:59.401Z",
+      "completedAt": "2025-12-03T16:36:32.993Z",
+      "duration": 573592
+    },
+    {
+      "phase": "quality-assurance",
+      "status": "completed",
+      "startedAt": "2025-12-03T16:36:32.994Z",
+      "completedAt": "2025-12-03T16:36:36.357Z",
+      "duration": 3363
+    },
+    {
+      "phase": "security-audit",
+      "status": "completed",
+      "startedAt": "2025-12-03T16:36:36.357Z",
+      "completedAt": "2025-12-03T16:37:19.594Z",
+      "duration": 43237
+    },
+    {
+      "phase": "code-generation",
+      "status": "completed",
+      "startedAt": "2025-12-03T16:37:19.617Z",
+      "completedAt": "2025-12-03T16:47:32.396Z",
+      "duration": 612779
+    },
+    {
+      "phase": "quality-assurance",
+      "status": "completed",
+      "startedAt": "2025-12-03T16:47:32.397Z",
+      "completedAt": "2025-12-03T16:47:34.963Z",
+      "duration": 2566
+    },
+    {
+      "phase": "security-audit",
+      "status": "completed",
+      "startedAt": "2025-12-03T16:47:34.963Z",
+      "completedAt": "2025-12-03T16:48:28.216Z",
+      "duration": 53253
+    },
+    {
+      "phase": "code-generation",
+      "status": "completed",
+      "startedAt": "2025-12-03T16:48:28.233Z",
+      "completedAt": "2025-12-03T16:58:45.861Z",
+      "duration": 617628
+    },
+    {
+      "phase": "quality-assurance",
+      "status": "completed",
+      "startedAt": "2025-12-03T16:58:45.862Z",
+      "completedAt": "2025-12-03T16:58:48.378Z",
+      "duration": 2516
+    },
+    {
+      "phase": "security-audit",
+      "status": "completed",
+      "startedAt": "2025-12-03T16:58:48.378Z",
+      "completedAt": "2025-12-03T16:59:34.234Z",
+      "duration": 45856
+    }
+  ],
+  "errors": [
+    {
+      "phase": "quality-assurance",
+      "message": "Test failure: Error Handling Test in C:\\Projects\\NewAgent\\output\\app_1764778928410\\src\\hooks\\useRefreshByUser.ts: API calls should have error handling",
+      "recoverable": true,
+      "timestamp": "2025-12-03T16:58:48.377Z"
+    },
+    {
+      "phase": "quality-assurance",
+      "message": "Test failure: Error Handling Test in C:\\Projects\\NewAgent\\output\\app_1764778928410\\src\\hooks\\useRefreshOnFocus.ts: API calls should have error handling",
+      "recoverable": true,
+      "timestamp": "2025-12-03T16:58:48.377Z"
+    },
+    {
+      "phase": "security-audit",
+      "message": "SECURITY [high]: Potentially vulnerable dependency: axios in package.json - FIX: Update axios to latest version",
+      "recoverable": true,
+      "timestamp": "2025-12-03T16:59:34.232Z"
+    },
+    {
+      "phase": "security-audit",
+      "message": "SECURITY [high]: Sensitive authentication state persisted in AsyncStorage in src/stores/appStore.ts:110 - FIX: Move isAuthenticated flag and sensitive user data to SecureStore, or rely solely on the presence of a valid token in SecureStore to determine authentication state. Only persist non-sensitive app data in AsyncStorage.",
+      "recoverable": true,
+      "timestamp": "2025-12-03T16:59:34.232Z"
+    }
+  ],
+  "outputPath": "C:\\Projects\\NewAgent\\output\\app_1764778928410",
+  "marketResearch": {
+    "appConcept": {
+      "name": "SplitSmart",
+      "tagline": "Split bills without the awkwardness",
+      "description": "Split bills fairly, even with different orders. Scan receipts with OCR, handle tax and tip, settle up with payment links. Track who owes what over time.",
+      "category": "finance",
+      "subcategory": "Bill Splitting",
+      "keywords": [
+        "split",
+        "bills",
+        "friends",
+        "money",
+        "expenses"
+      ],
+      "uniqueValueProposition": "Solves: Splitting restaurant bills and group expenses is socially awkward and error-prone. Split bills without the awkwardness",
+      "targetAudience": {
+        "demographics": {
+          "ageRange": "22-55",
+          "gender": "all",
+          "income": "medium",
+          "location": [
+            "United States",
+            "Canada",
+            "UK"
+          ]
+        },
+        "psychographics": {
+          "interests": [
+            "personal finance",
+            "saving",
+            "investing"
+          ],
+          "painPoints": [
+            "Overspending",
+            "No budget visibility"
+          ],
+          "goals": [
+            "Save money",
+            "Financial security"
+          ]
+        },
+        "marketSize": {
+          "tam": 100000000,
+          "sam": 20000000,
+          "som": 1000000
+        }
+      },
+      "coreFeatures": [
+        {
+          "name": "Transaction Tracking",
+          "description": "Log income and expenses easily",
+          "priority": "must-have",
+          "complexity": "medium",
+          "screens": [
+            "HomeScreen",
+            "AddTransactionScreen"
+          ],
+          "dataRequirements": [
+            "transactions"
+          ]
+        },
+        {
+          "name": "Budget Categories",
+          "description": "Organize spending into categories",
+          "priority": "must-have",
+          "complexity": "medium",
+          "screens": [
+            "BudgetScreen",
+            "CategoryScreen"
+          ],
+          "dataRequirements": [
+            "budgets",
+            "categories"
+          ]
+        },
+        {
+          "name": "Visual Reports",
+          "description": "Charts and graphs of spending patterns",
+          "priority": "must-have",
+          "complexity": "medium",
+          "screens": [
+            "ReportsScreen"
+          ],
+          "dataRequirements": [
+            "analytics"
+          ]
+        },
+        {
+          "name": "Bill Reminders",
+          "description": "Never miss a payment",
+          "priority": "should-have",
+          "complexity": "low",
+          "screens": [
+            "RemindersScreen"
+          ],
+          "dataRequirements": [
+            "bills"
+          ]
+        }
+      ],
+      "premiumFeatures": [
+        {
+          "name": "Bank Sync",
+          "description": "Automatic transaction import",
+          "priority": "nice-to-have",
+          "complexity": "high",
+          "screens": [
+            "SyncScreen"
+          ],
+          "dataRequirements": [
+            "bank_connections"
+          ]
+        },
+        {
+          "name": "Investment Tracking",
+          "description": "Track investments and net worth",
+          "priority": "nice-to-have",
+          "complexity": "high",
+          "screens": [
+            "InvestmentsScreen"
+          ],
+          "dataRequirements": [
+            "investments"
+          ]
+        }
+      ]
+    },
+    "marketAnalysis": {
+      "trendScore": 73,
+      "demandIndicators": [
+        "Growing interest in finance apps",
+        "Users seeking solutions for: Splitting restaurant bills and group expenses is socially awkward and error-prone",
+        "Increasing mobile-first behavior",
+        "Strong willingness to pay for quality apps"
+      ],
+      "seasonality": "low",
+      "growthPotential": "growing",
+      "barriers": [
+        "Established competitors",
+        "User acquisition costs",
+        "App store discoverability"
+      ],
+      "opportunities": [
+        "Underserved niche",
+        "Better UX than competitors",
+        "Mobile-native approach",
+        "Subscription model viability"
+      ]
+    },
+    "competitorAnalysis": {
+      "directCompetitors": [
+        {
+          "name": "Generic Competitor 1",
+          "downloads": "1M+",
+          "rating": 4.2,
+          "pricing": "Freemium",
+          "strengths": [
+            "Established user base",
+            "Feature rich"
+          ],
+          "weaknesses": [
+            "Complicated UI",
+            "Expensive premium"
+          ]
+        },
+        {
+          "name": "Generic Competitor 2",
+          "downloads": "500K+",
+          "rating": 4,
+          "pricing": "Free with ads",
+          "strengths": [
+            "Free tier",
+            "Simple"
+          ],
+          "weaknesses": [
+            "Limited features",
+            "Ads are intrusive"
+          ]
+        }
+      ],
+      "indirectCompetitors": [
+        {
+          "name": "Alternative Solution",
+          "downloads": "2M+",
+          "rating": 4.3,
+          "pricing": "Subscription",
+          "strengths": [
+            "Well-known brand"
+          ],
+          "weaknesses": [
+            "Not mobile-focused",
+            "Expensive"
+          ]
+        }
+      ],
+      "marketGaps": [
+        "Specific focus on: Splitting restaurant bills and group expenses is socially awkward and error-prone",
+        "Modern, clean user interface",
+        "Fair pricing for value provided",
+        "Privacy-respecting approach"
+      ],
+      "differentiators": [
+        "Split bills without the awkwardness",
+        "Purpose-built for mobile",
+        "User-centric design",
+        "Transparent pricing"
+      ]
+    },
+    "revenueProjection": {
+      "model": "freemium",
+      "pricing": {
+        "freeTier": true,
+        "premiumPrice": 6.99,
+        "subscriptionTiers": [
+          {
+            "name": "Free",
+            "price": 0,
+            "interval": "monthly",
+            "features": [
+              "Basic features",
+              "Limited usage"
+            ]
+          },
+          {
+            "name": "Pro",
+            "price": 6.99,
+            "interval": "monthly",
+            "features": [
+              "All features",
+              "No ads",
+              "Cloud sync"
+            ]
+          },
+          {
+            "name": "Pro Annual",
+            "price": 49.99,
+            "interval": "yearly",
+            "features": [
+              "All Pro features",
+              "40% savings"
+            ]
+          }
+        ]
+      },
+      "projectedMRR": 44553,
+      "projectedARR": 591103,
+      "breakEvenMonths": 8,
+      "assumptions": [
+        "3% free-to-paid conversion",
+        "5% monthly churn",
+        "Organic growth via ASO",
+        "Word-of-mouth referrals"
+      ]
+    },
+    "technicalRequirements": {
+      "platforms": [
+        "ios",
+        "android"
+      ],
+      "minimumOS": {
+        "ios": "14.0",
+        "android": "10.0"
+      },
+      "permissions": [
+        "INTERNET",
+        "NOTIFICATIONS"
+      ],
+      "thirdPartyServices": [
+        {
+          "name": "Firebase",
+          "purpose": "Authentication and analytics",
+          "required": true,
+          "alternatives": [
+            "Supabase"
+          ]
+        },
+        {
+          "name": "RevenueCat",
+          "purpose": "Subscription management",
+          "required": false,
+          "alternatives": [
+            "Stripe"
+          ]
+        }
+      ],
+      "dataStorage": "hybrid",
+      "offlineSupport": true,
+      "pushNotifications": true
+    }
+  },
+  "designSystem": {
+    "brand": {
+      "personality": [
+        "trustworthy",
+        "professional",
+        "secure"
+      ],
+      "tone": "professional",
+      "visualStyle": "modern"
+    },
+    "colors": {
+      "primary": {
+        "50": "#F5F8FE",
+        "100": "#EBF2FE",
+        "200": "#CEDFFC",
+        "300": "#B0CDFB",
+        "400": "#75A7F8",
+        "500": "#3B82F6",
+        "600": "#3575DD",
+        "700": "#2F68C4",
+        "800": "#295BAC",
+        "900": "#234E93"
+      },
+      "secondary": {
+        "50": "#F7F7F8",
+        "100": "#F0F0F2",
+        "200": "#DADBDF",
+        "300": "#C3C6CC",
+        "400": "#979CA6",
+        "500": "#6B7280",
+        "600": "#606673",
+        "700": "#555B66",
+        "800": "#4A4F59",
+        "900": "#40444C"
+      },
+      "accent": {
+        "50": "#F3F6FD",
+        "100": "#E8EDFB",
+        "200": "#C6D2F5",
+        "300": "#A4B8EF",
+        "400": "#6083E3",
+        "500": "#1D4ED8",
+        "600": "#1A46C2",
+        "700": "#173EAC",
+        "800": "#143697",
+        "900": "#112E81"
+      },
+      "neutral": {
+        "50": "#FAFAFA",
+        "100": "#F5F5F5",
+        "200": "#E5E5E5",
+        "300": "#D4D4D4",
+        "400": "#A3A3A3",
+        "500": "#737373",
+        "600": "#525252",
+        "700": "#404040",
+        "800": "#262626",
+        "900": "#171717"
+      },
+      "semantic": {
+        "success": "#10B981",
+        "warning": "#F59E0B",
+        "error": "#EF4444",
+        "info": "#3B82F6"
+      },
+      "gradients": [
+        {
+          "name": "primary",
+          "colors": [
+            "#3B82F6",
+            "#1D4ED8"
+          ],
+          "direction": "to bottom right"
+        }
+      ]
+    },
+    "typography": {
+      "fontFamily": {
+        "heading": "System",
+        "body": "System",
+        "mono": "Courier"
+      },
+      "scale": {
+        "h1": {
+          "fontSize": 32,
+          "lineHeight": 40,
+          "fontWeight": "700"
+        },
+        "h2": {
+          "fontSize": 24,
+          "lineHeight": 32,
+          "fontWeight": "600"
+        },
+        "h3": {
+          "fontSize": 20,
+          "lineHeight": 28,
+          "fontWeight": "600"
+        },
+        "h4": {
+          "fontSize": 18,
+          "lineHeight": 24,
+          "fontWeight": "500"
+        },
+        "body": {
+          "fontSize": 16,
+          "lineHeight": 24,
+          "fontWeight": "400"
+        },
+        "bodySmall": {
+          "fontSize": 14,
+          "lineHeight": 20,
+          "fontWeight": "400"
+        },
+        "caption": {
+          "fontSize": 12,
+          "lineHeight": 16,
+          "fontWeight": "400"
+        },
+        "button": {
+          "fontSize": 16,
+          "lineHeight": 24,
+          "fontWeight": "600"
+        }
+      }
+    },
+    "spacing": {
+      "base": 4,
+      "scale": [
+        0,
+        4,
+        8,
+        12,
+        16,
+        20,
+        24,
+        32,
+        40,
+        48,
+        64
+      ]
+    },
+    "components": {
+      "buttons": {
+        "variants": [
+          "primary",
+          "secondary",
+          "outline",
+          "ghost",
+          "danger"
+        ],
+        "sizes": [
+          "sm",
+          "md",
+          "lg"
+        ],
+        "states": [
+          "default",
+          "hover",
+          "active",
+          "disabled",
+          "loading"
+        ]
+      },
+      "inputs": {
+        "variants": [
+          "default",
+          "filled",
+          "outlined"
+        ],
+        "sizes": [
+          "sm",
+          "md",
+          "lg"
+        ],
+        "states": [
+          "default",
+          "focus",
+          "error",
+          "disabled"
+        ]
+      },
+      "cards": {
+        "variants": [
+          "default",
+          "elevated",
+          "outlined",
+          "interactive"
+        ],
+        "sizes": [
+          "sm",
+          "md",
+          "lg"
+        ],
+        "states": [
+          "default",
+          "hover",
+          "selected"
+        ]
+      },
+      "lists": {
+        "variants": [
+          "default",
+          "compact",
+          "detailed"
+        ],
+        "sizes": [
+          "sm",
+          "md",
+          "lg"
+        ],
+        "states": [
+          "default",
+          "empty",
+          "loading"
+        ]
+      },
+      "modals": {
+        "variants": [
+          "default",
+          "fullscreen",
+          "bottom-sheet"
+        ],
+        "sizes": [
+          "sm",
+          "md",
+          "lg",
+          "full"
+        ],
+        "states": [
+          "open",
+          "closed"
+        ]
+      },
+      "navigation": {
+        "variants": [
+          "tabs",
+          "drawer",
+          "stack"
+        ],
+        "sizes": [
+          "default"
+        ],
+        "states": [
+          "active",
+          "inactive"
+        ]
+      },
+      "feedback": {
+        "variants": [
+          "toast",
+          "alert",
+          "snackbar",
+          "badge"
+        ],
+        "sizes": [
+          "sm",
+          "md"
+        ],
+        "states": [
+          "success",
+          "warning",
+          "error",
+          "info"
+        ]
+      }
+    },
+    "screens": [
+      {
+        "name": "Home",
+        "route": "/(tabs)/index",
+        "layout": "scroll",
+        "components": [
+          {
+            "type": "Header",
+            "variant": "default",
+            "props": {
+              "title": "SplitSmart"
+            },
+            "position": {
+              "x": 0,
+              "y": 0,
+              "width": "100%",
+              "height": "60"
+            }
+          },
+          {
+            "type": "Card",
+            "variant": "elevated",
+            "props": {
+              "title": "Welcome"
+            },
+            "position": {
+              "x": 16,
+              "y": 80,
+              "width": "calc(100% - 32px)",
+              "height": "auto"
+            }
+          }
+        ],
+        "interactions": [
+          {
+            "trigger": "onPress",
+            "action": "navigate",
+            "target": "/details"
+          }
+        ],
+        "dataBindings": [
+          {
+            "component": "Card",
+            "property": "data",
+            "source": "homeData"
+          }
+        ]
+      },
+      {
+        "name": "Profile",
+        "route": "/(tabs)/profile",
+        "layout": "scroll",
+        "components": [
+          {
+            "type": "Avatar",
+            "variant": "large",
+            "props": {},
+            "position": {
+              "x": 0,
+              "y": 0,
+              "width": "100",
+              "height": "100"
+            }
+          },
+          {
+            "type": "Form",
+            "variant": "default",
+            "props": {
+              "fields": [
+                "name",
+                "email",
+                "bio"
+              ]
+            },
+            "position": {
+              "x": 16,
+              "y": 120,
+              "width": "calc(100% - 32px)",
+              "height": "auto"
+            }
+          }
+        ],
+        "interactions": [
+          {
+            "trigger": "onSubmit",
+            "action": "updateProfile",
+            "target": "profileStore"
+          }
+        ],
+        "dataBindings": [
+          {
+            "component": "Avatar",
+            "property": "src",
+            "source": "user.avatar"
+          },
+          {
+            "component": "Form",
+            "property": "values",
+            "source": "user"
+          }
+        ]
+      },
+      {
+        "name": "Settings",
+        "route": "/(tabs)/settings",
+        "layout": "scroll",
+        "components": [
+          {
+            "type": "List",
+            "variant": "default",
+            "props": {
+              "items": [
+                "Notifications",
+                "Privacy",
+                "Theme",
+                "Help"
+              ]
+            },
+            "position": {
+              "x": 0,
+              "y": 0,
+              "width": "100%",
+              "height": "auto"
+            }
+          }
+        ],
+        "interactions": [
+          {
+            "trigger": "onPress",
+            "action": "navigate",
+            "target": "/settings/:item"
+          }
+        ],
+        "dataBindings": [
+          {
+            "component": "List",
+            "property": "items",
+            "source": "settingsItems"
+          }
+        ]
+      }
+    ],
+    "animations": {
+      "transitions": {
+        "duration": {
+          "fast": 150,
+          "normal": 300,
+          "slow": 500
+        },
+        "easing": {
+          "standard": "cubic-bezier(0.4, 0, 0.2, 1)",
+          "accelerate": "cubic-bezier(0.4, 0, 1, 1)",
+          "decelerate": "cubic-bezier(0, 0, 0.2, 1)"
+        }
+      },
+      "microInteractions": [
+        {
+          "name": "buttonPress",
+          "trigger": "onPressIn",
+          "animation": "scale(0.98)",
+          "duration": 100
+        },
+        {
+          "name": "cardHover",
+          "trigger": "onHoverIn",
+          "animation": "translateY(-2px)",
+          "duration": 200
+        },
+        {
+          "name": "fadeIn",
+          "trigger": "onMount",
+          "animation": "opacity 0->1",
+          "duration": 300
+        }
+      ]
+    },
+    "accessibility": {
+      "wcagLevel": "AA",
+      "colorContrast": {
+        "normal": 4.5,
+        "large": 3
+      },
+      "touchTargetSize": 44,
+      "screenReaderSupport": true,
+      "reduceMotionSupport": true
+    }
+  },
+  "qualityReport": {
+    "typescript": {
+      "passed": true,
+      "errors": [],
+      "warnings": []
+    },
+    "unitTests": {
+      "total": 204,
+      "passed": 202,
+      "failed": 2,
+      "skipped": 0,
+      "coverage": 99,
+      "duration": 0,
+      "failures": [
+        {
+          "name": "Error Handling Test",
+          "file": "C:\\Projects\\NewAgent\\output\\app_1764778928410\\src\\hooks\\useRefreshByUser.ts",
+          "message": "API calls should have error handling"
+        },
+        {
+          "name": "Error Handling Test",
+          "file": "C:\\Projects\\NewAgent\\output\\app_1764778928410\\src\\hooks\\useRefreshOnFocus.ts",
+          "message": "API calls should have error handling"
+        }
+      ]
+    },
+    "integrationTests": {
+      "total": 0,
+      "passed": 0,
+      "failed": 0,
+      "skipped": 0,
+      "coverage": 0,
+      "duration": 0,
+      "failures": []
+    },
+    "e2eTests": {
+      "total": 0,
+      "passed": 0,
+      "failed": 0,
+      "skipped": 0,
+      "coverage": 0,
+      "duration": 0,
+      "failures": []
+    },
+    "performance": {
+      "bundleSize": 55904,
+      "startupTime": 555,
+      "memoryUsage": 139760,
+      "renderTime": {}
+    },
+    "accessibility": {
+      "score": 100,
+      "violations": [],
+      "warnings": []
+    },
+    "codeQuality": {
+      "lintErrors": 0,
+      "lintWarnings": 10,
+      "complexity": 4,
+      "duplication": 0,
+      "maintainability": 83
+    }
+  },
+  "securityAudit": {
+    "overallRisk": "high",
+    "score": 36,
+    "vulnerabilities": [
+      {
+        "id": "VULN-1",
+        "category": "cryptography",
+        "severity": "low",
+        "title": "Math.random() used (not cryptographically secure)",
+        "description": "Found: \"Math.random()\"",
+        "file": "src\\stores\\appStore.ts",
+        "line": 105,
+        "cwe": "CWE-330",
+        "fix": "Use modern cryptographic algorithms (SHA-256+, crypto.getRandomValues())",
+        "verified": false
+      },
+      {
+        "id": "VULN-2",
+        "category": "cryptography",
+        "severity": "low",
+        "title": "Math.random() used (not cryptographically secure)",
+        "description": "Found: \"Math.random()\"",
+        "file": "src\\stores\\appStore.ts",
+        "line": 167,
+        "cwe": "CWE-330",
+        "fix": "Use modern cryptographic algorithms (SHA-256+, crypto.getRandomValues())",
+        "verified": false
+      },
+      {
+        "id": "VULN-3",
+        "category": "cryptography",
+        "severity": "low",
+        "title": "Math.random() used (not cryptographically secure)",
+        "description": "Found: \"Math.random()\"",
+        "file": "src\\stores\\appStore.ts",
+        "line": 207,
+        "cwe": "CWE-330",
+        "fix": "Use modern cryptographic algorithms (SHA-256+, crypto.getRandomValues())",
+        "verified": false
+      },
+      {
+        "id": "VULN-4",
+        "category": "extraneous-functionality",
+        "severity": "low",
+        "title": "TODO/FIXME comment (incomplete implementation)",
+        "description": "Found: \"// TODO\"",
+        "file": "src\\utils\\helpers.ts",
+        "line": 1,
+        "cwe": "CWE-489",
+        "fix": "Remove debug code and console.log statements for production",
+        "verified": false
+      },
+      {
+        "id": "DEP-axios",
+        "category": "code-quality",
+        "severity": "high",
+        "title": "Potentially vulnerable dependency: axios",
+        "description": "Server-Side Request Forgery",
+        "file": "package.json",
+        "fix": "Update axios to latest version",
+        "verified": false
+      },
+      {
+        "severity": "high",
+        "title": "Sensitive authentication state persisted in AsyncStorage",
+        "description": "The appStore.ts persists user authentication state and user data (including email) in AsyncStorage via zustand persist middleware. AsyncStorage is not encrypted and can be accessed by other apps or through device backups. While auth tokens are correctly stored in SecureStore, the isAuthenticated flag and user object in AsyncStorage create a security gap where authentication state can be manipulated.",
+        "file": "src/stores/appStore.ts",
+        "line": 110,
+        "cwe": "CWE-922",
+        "fix": "Move isAuthenticated flag and sensitive user data to SecureStore, or rely solely on the presence of a valid token in SecureStore to determine authentication state. Only persist non-sensitive app data in AsyncStorage.",
+        "id": "AI-1",
+        "category": "insecure-storage",
+        "verified": false
+      },
+      {
+        "severity": "medium",
+        "title": "Missing API URL validation allows arbitrary endpoints",
+        "description": "The API_URL is loaded from environment variable EXPO_PUBLIC_API_URL with only a null check. There is no validation to ensure it uses HTTPS or points to a trusted domain. An attacker who can modify the environment configuration could redirect all API calls to a malicious server.",
+        "file": "src/services/api.service.ts",
+        "line": 9,
+        "cwe": "CWE-20",
+        "fix": "Validate that API_URL starts with 'https://' and optionally check against a whitelist of allowed domains. Example: if (!API_URL.startsWith('https://')) { throw new Error('API_URL must use HTTPS'); }",
+        "id": "AI-2",
+        "category": "code-quality",
+        "verified": false
+      },
+      {
+        "severity": "medium",
+        "title": "Password sent without client-side validation",
+        "description": "The login and register methods in api.service.ts accept passwords without any client-side validation for minimum length, complexity, or strength requirements. While server-side validation should exist, lack of client-side checks can lead to weak passwords being submitted.",
+        "file": "src/services/api.service.ts",
+        "line": 105,
+        "cwe": "CWE-521",
+        "fix": "Implement client-side password validation before sending to server. Enforce minimum length (e.g., 8 characters), complexity requirements, and provide user feedback. Example: if (password.length < 8) { throw new Error('Password must be at least 8 characters'); }",
+        "id": "AI-3",
+        "category": "broken-auth",
+        "verified": false
+      },
+      {
+        "severity": "low",
+        "title": "Email normalization may cause authentication bypass",
+        "description": "The login and register methods automatically normalize emails with .trim().toLowerCase() on the client side. If the server doesn't apply identical normalization, this could lead to inconsistent user lookups or the ability to create duplicate accounts with different casing, potentially leading to authentication issues.",
+        "file": "src/services/api.service.ts",
+        "line": 108,
+        "cwe": "CWE-178",
+        "fix": "Ensure server-side email normalization exactly matches client-side normalization, or rely solely on server-side normalization and send emails as-is from the client.",
+        "id": "AI-4",
+        "category": "broken-auth",
+        "verified": false
+      },
+      {
+        "severity": "low",
+        "title": "Insecure token deletion error handling",
+        "description": "In the logout method and response interceptor, failures to delete auth tokens from SecureStore are only logged with console.warn but don't prevent the logout flow or inform the user. If token deletion fails, the token remains in secure storage, potentially allowing unauthorized access if the device is compromised.",
+        "file": "src/services/api.service.ts",
+        "line": 141,
+        "cwe": "CWE-755",
+        "fix": "Consider surfacing token deletion failures to the user or implementing retry logic. At minimum, ensure the application state treats the user as logged out even if token deletion fails, and attempt to delete the token on next app launch.",
+        "id": "AI-5",
+        "category": "broken-auth",
+        "verified": false
+      }
+    ],
+    "compliance": [
+      {
+        "standard": "OWASP-M2",
+        "requirement": "Secure data storage with encryption",
+        "status": "pass",
+        "notes": "SecureStore detected for sensitive data"
+      },
+      {
+        "standard": "OWASP-M3",
+        "requirement": "HTTPS-only communication",
+        "status": "pass",
+        "notes": "All network calls use HTTPS"
+      },
+      {
+        "standard": "OWASP-M4",
+        "requirement": "Secure authentication implementation",
+        "status": "pass",
+        "notes": "Authentication handling detected"
+      },
+      {
+        "standard": "OWASP-M7",
+        "requirement": "Input validation and sanitization",
+        "status": "pass",
+        "notes": "Input validation libraries detected"
+      },
+      {
+        "standard": "OWASP-M7",
+        "requirement": "Proper error handling",
+        "status": "pass",
+        "notes": "Error handling implemented"
+      }
+    ],
+    "recommendations": [
+      {
+        "priority": "medium",
+        "category": "cryptography",
+        "recommendation": "Use strong cryptographic algorithms",
+        "implementation": "Replace MD5/SHA1 with SHA-256 or better; use crypto.getRandomValues() instead of Math.random()"
+      },
+      {
+        "priority": "low",
+        "category": "extraneous-functionality",
+        "recommendation": "Remove debug code before release",
+        "implementation": "Remove console.log, debugger statements, and test code from production builds"
+      },
+      {
+        "priority": "high",
+        "category": "code-quality",
+        "recommendation": "Remove dangerous code patterns",
+        "implementation": "Eliminate eval(), innerHTML, and dynamic code execution"
+      },
+      {
+        "priority": "high",
+        "category": "insecure-storage",
+        "recommendation": "Encrypt sensitive data at rest",
+        "implementation": "Use SecureStore with encryption for sensitive data persistence"
+      },
+      {
+        "priority": "critical",
+        "category": "broken-auth",
+        "recommendation": "Remove all hardcoded credentials",
+        "implementation": "Use environment variables and secure vaults for secrets"
+      },
+      {
+        "priority": "medium",
+        "category": "general",
+        "recommendation": "Implement security headers for all API requests",
+        "implementation": "Add security headers in axios interceptors (X-Content-Type-Options, X-Frame-Options, etc.)"
+      }
+    ]
+  },
+  "iteration": 3
+}

@@ -1,0 +1,9 @@
+Welcome to SplitSmart! This initial release includes:
+
+• Create expense groups for roommates, trips, and events
+• Split bills equally or with custom amounts
+• Track balances and see who owes what
+• Settle up with one-tap payment links
+• 7-day free trial of premium features
+
+We'd love to hear your feedback! Rate us on the App Store or contact support@splitsmart.app.

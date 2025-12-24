@@ -1,0 +1,17 @@
+# App Store Connect
+app_identifier("com.splitsmart.app")
+apple_id("your-apple-id@example.com")  # Update with your Apple ID
+team_id("XXXXXXXXXX")  # Update with your Team ID
+
+# Google Play
+json_key_file("./fastlane/play-store-credentials.json")  # Path to service account JSON
+package_name("com.splitsmart.app")
+
+# For all platforms
+for_platform :ios do
+  app_identifier("com.splitsmart.app")
+end
+
+for_platform :android do
+  package_name("com.splitsmart.app")
+end
