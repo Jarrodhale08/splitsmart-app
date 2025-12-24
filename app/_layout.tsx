@@ -13,6 +13,8 @@ import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
 
 import { useAuthStore } from '../src/stores/authStore';
 import { useSubscriptionStore } from '../src/stores/subscriptionStore';
+import { useRevenueCatInit } from '../src/hooks/useRevenueCatInit';
+import { useNotificationInit } from '../src/hooks/useNotificationInit';
 
 import '../global.css';
 
@@ -39,6 +41,10 @@ function RootLayoutNav() {
 
   const { user, isInitialized: authInitialized, initialize: initializeAuth } = useAuthStore();
   const { initialize: initializeSubscription } = useSubscriptionStore();
+
+  // Initialize RevenueCat and Notifications
+  useRevenueCatInit();
+  useNotificationInit();
 
   const [isLoading, setIsLoading] = useState(true);
   const [hasCompletedOnboarding, setHasCompletedOnboarding] = useState<boolean | null>(null);
@@ -121,6 +127,7 @@ function RootLayoutNav() {
         <Stack.Screen name="(auth)" options={{ gestureEnabled: false }} />
         <Stack.Screen name="(tabs)" options={{ gestureEnabled: false }} />
         <Stack.Screen name="subscription" options={{ presentation: 'modal' }} />
+        <Stack.Screen name="customer-center" options={{ presentation: 'modal' }} />
         <Stack.Screen name="group/[id]" options={{ headerShown: true, title: 'Group' }} />
         <Stack.Screen name="expense/add" options={{ headerShown: true, title: 'Add Expense', presentation: 'modal' }} />
       </Stack>

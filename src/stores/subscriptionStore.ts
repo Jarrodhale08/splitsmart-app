@@ -37,6 +37,7 @@ interface SubscriptionState {
   purchasePackage: (pkg: PurchasesPackage) => Promise<{ success: boolean; error?: string }>;
   restorePurchases: () => Promise<{ success: boolean; error?: string }>;
   setCustomerInfo: (info: CustomerInfo) => void;
+  setPremium: (isPremium: boolean) => void;
   reset: () => void;
 }
 
@@ -167,6 +168,10 @@ export const useSubscriptionStore = create<SubscriptionState>()(
           trialEndDate: isInTrial ? expirationDate : null,
           isTrialEligible: !isPremium && !isInTrial,
         });
+      },
+
+      setPremium: (isPremium: boolean) => {
+        set({ isPremium });
       },
 
       reset: () => set(initialState),
